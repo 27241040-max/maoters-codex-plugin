@@ -1,14 +1,14 @@
 {
   "mcpServers": {
-    "maoters": {
-      "url": "https://admin.maoters.com/ai-listing/mcp",
+    "maoters-staging": {
+      "url": "https://staging-admin.maoters.com/ai-listing/mcp",
       "extensions": {
         "com.openai": {
           "auth": {
             "type": "oauth",
-            "authorizationUrl": "https://admin.maoters.com/ai-listing/oauth/authorize",
-            "tokenUrl": "https://admin.maoters.com/ai-listing/oauth/token",
-            "registrationUrl": "https://admin.maoters.com/ai-listing/oauth/register",
+            "authorizationUrl": "https://staging-admin.maoters.com/ai-listing/oauth/authorize",
+            "tokenUrl": "https://staging-admin.maoters.com/ai-listing/oauth/token",
+            "registrationUrl": "https://staging-admin.maoters.com/ai-listing/oauth/register",
             "client": {
               "mode": "dcr"
             }
