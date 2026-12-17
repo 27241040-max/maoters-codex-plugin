@@ -1,0 +1,6 @@
+{
+  "maoters-staging": {
+    "type": "http",
+    "url": "https://staging-mcp.maoters.com/mcp"
+  }
+}

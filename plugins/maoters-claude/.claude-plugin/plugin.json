@@ -1,0 +1,10 @@
+{
+  "name": "maoters",
+  "version": "1.0.0",
+  "description": "搜索、展示、上架和修改 Maoters 店铺商品；用自己的后台账号登录，所有改动都可以撤销",
+  "author": {
+    "name": "Maoters",
+    "url": "https://www.maoters.com"
+  },
+  "homepage": "https://www.maoters.com"
+}

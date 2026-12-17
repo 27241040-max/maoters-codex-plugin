@@ -16,3 +16,16 @@ codex plugin add maoters@maoters-staging
 ```
 
 电脑上要装有 Git（Windows 装 Git for Windows）。之前手动添加过 Maoters 服务器的，装好插件后把手动加的那个删掉，免得工具出现两遍。
+
+## Claude Code
+
+```
+claude plugin marketplace add 27241040-max/maoters-codex-plugin#staging
+claude plugin install maoters@maoters-staging
+```
+
+装好后在 Claude Code 里输入 /mcp，选 Maoters 登录。
+
+## 其它 AI 应用
+
+Claude 网页版、Cursor、VS Code 等直接添加连接器地址：https://staging-mcp.maoters.com/mcp

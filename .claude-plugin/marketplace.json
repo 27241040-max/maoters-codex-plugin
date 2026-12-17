@@ -1,0 +1,15 @@
+{
+  "name": "maoters-staging",
+  "owner": {
+    "name": "Maoters",
+    "url": "https://www.maoters.com"
+  },
+  "plugins": [
+    {
+      "name": "maoters",
+      "description": "搜索、展示、上架和修改 Maoters 店铺商品；用自己的后台账号登录，所有改动都可以撤销",
+      "source": "./plugins/maoters-claude",
+      "category": "productivity"
+    }
+  ]
+}
