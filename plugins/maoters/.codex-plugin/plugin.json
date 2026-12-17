@@ -9,7 +9,7 @@
   "homepage": "https://www.maoters.com",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Maoters 商品（测试）",
+    "displayName": "Maoters 测试",
     "shortDescription": "搜索、展示、上架和修改店铺商品",
     "longDescription": "用自己的 Maoters 后台账号登录后，在 Codex 里搜索和查看商品、建草稿、批量上架、改价格和图片，所有改动都可以撤销。",
     "developerName": "Maoters",

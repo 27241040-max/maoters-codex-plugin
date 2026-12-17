@@ -1,11 +1,11 @@
-# Maoters 商品（测试） · Codex 插件
+# Maoters 测试 · Codex 插件
 
 在 Codex 里搜索、查看、上架和修改 Maoters 店铺的商品。用自己的 Maoters 后台账号登录，能做什么跟后台权限一样。
 
 ## 安装
 
-1. Codex → 插件 → 添加市场（Add marketplace），填 `27241040-max/maoters-codex-plugin`，分支填 `staging`
-2. 在列表里找到「Maoters 商品（测试）」，点 + 安装
+1. Codex → 插件 → 添加市场（Add marketplace），填 `27241040-max/maoters-codex-plugin`，Git 引用填 `staging`
+2. 在列表里找到「Maoters 测试」，点 + 安装
 3. 按提示用 Maoters 后台账号登录
 
 也可以在终端里装：
