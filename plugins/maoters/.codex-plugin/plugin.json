@@ -1,0 +1,30 @@
+{
+  "name": "maoters",
+  "version": "1.0.0",
+  "description": "Search, show, draft and change products in the Maoters store.",
+  "author": {
+    "name": "Maoters",
+    "url": "https://www.maoters.com"
+  },
+  "homepage": "https://www.maoters.com",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Maoters 商品",
+    "shortDescription": "搜索、展示、上架和修改店铺商品",
+    "longDescription": "用自己的 Maoters 后台账号登录后，在 Codex 里搜索和查看商品、建草稿、批量上架、改价格和图片，所有改动都可以撤销。",
+    "developerName": "Maoters",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.maoters.com",
+    "defaultPrompt": [
+      "看看我的商品",
+      "看看所有草稿"
+    ],
+    "brandColor": "#E8602F",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
